@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+dist/
+build/
+*.manifest
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+.venv
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.ruff_cache/
+
+# Test outputs
+test_*.png
+test_*.map
+tmp/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Development
+.python-version
+
+# Keep these directories (not ignored)
+!docs/
+!scripts/
+!openspec/
+!test_map/
+
+# Keep these files (not ignored)
+!MapAnalyzer.spec
+!README.md
+!AGENTS.md
+!.python-version
